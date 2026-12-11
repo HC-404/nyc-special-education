@@ -1,0 +1,65 @@
+
+body {
+    font-family: 'Source Sans 3', sans-serif;
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 0 20px;
+    font-size: clamp(17px, 2vw, 19px);
+    line-height: 1.6;
+    color: black;
+    background-color: white;
+}
+
+h1 {
+    font-size: clamp(28px, 5vw, 40px);
+    font-weight: 700;
+    line-height: 1.15;
+    margin-bottom: 15px;
+}
+
+.subhead {
+    font-size: clamp(18px, 3vw, 22px);
+    line-height: 1.4;
+}
+
+.byline {
+    font-size: 16px;
+    font-weight: 600;
+    margin-bottom: 0;
+}
+
+.date {
+    font-size: 14px;
+    margin-top: 4px;
+}
+
+.flourish-embed {
+    width: 100%;
+    max-width: 650px;
+    margin: 30px auto;
+}
+
+#datawrapper-vis-CEFZs {
+    width: 100%;
+    max-width: 650px;
+    margin: 30px auto;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+a {
+    color: #2166AC;
+    text-decoration: underline;
+}
+
+.methodology {
+    font-size: 14px;
+    line-height: 1.5;
+    color: #555;
+    border-top: 1px solid #ddd;
+    margin-top: 30px;
+    padding-top: 15px;
+}
